@@ -1,8 +1,41 @@
+/* Remove the max-width constraint on #root */
 #root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+  /* Remove or modify this line */
+  /* max-width: 1280px; */
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Add a container class for content that needs padding */
+.content-container {
+  padding: 1rem 2rem;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 100vw;
+  overflow-x: hidden;
+  background-color: #1e1e1e;
+  color: #fff;
+}
+
+/* Make sure your navigation bar is full width */
+nav {
+  width: 100%;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  box-sizing: border-box;
+}
+
+/* Adjust your main content containers */
+.container {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
 }
 
 .logo {
@@ -84,4 +117,13 @@
   button.full-width-sm {
     width: 100%;
   }
+}
+
+/* Cart button styling */
+.cart-button {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 1000;
+  /* Your existing styling */
 }
